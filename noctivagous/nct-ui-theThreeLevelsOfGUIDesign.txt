@@ -1,0 +1,117 @@
+nct-ui-theThreeLevelsOfGUIDesign
+
+importance of having AI make considered and
+developed UI for the context instead of allowing
+it to stop at basic blocking in of basic controls.
+
+example: 
+- positional buttons above a tree control will
+move the selected item up and down. (sometimes)
+- positional buttons on the tree items
+- draggable tree items.
+- tree items themselves have controls right aligned
+
+
+  
+Quality of experience scale:
+
+There is a a numeric value:
+
+ 1D
+  1. text input field by itself  - can be OK or the right choice
+  2. text input field with steppers - better, esp. if steppers are big enough to click.
+  3. horizontal slider - a big improvement over plain text input
+  for the right situations.  if just a text field was used and not a slider
+  when there should be one, then it is obviously a raw UI.
+  (AI and template forms often make this error.).  
+  4. a slider with numeric text field - better than just a slider by itself in many cases
+  because it allows the user to be precise or go outside of the range of the slider.
+  5. circular slider - for specific situations, especially angles and time of day.
+  6. vertical sliders - for specific situations.
+  
+  2D value
+  1. two sliders side by side
+  2. a 2d matrix (2d coordinates crosshair)
+  3. a range slider.
+
+
+
+1 - raw form input / vibe coded
+
+--- layout of controls is minimal and is just 
+single column.
+
+To begin with, it how much the UI looks
+like a form of data attributes matched
+to plain form GUI controls.
+
+- often just a sequential list, bare
+
+- e.g. numeric inputs are just text fields
+with the built-in OS steppers inside, no consideration
+for text control width matching decimal position length 
+or whether the right gui control is a slider
+instead of text input
+
+2. laid out
+
+- e.g. numeric inputs are distinguished for
+what kinds of presentation they should have.
+   - 1d slider, 2d matrix, circular slider
+   
+- ui space is more deliberate
+- more sliders, but nothing design like sliders with companion text field.
+
+
+- possibly at this level there is an established 
+design system for the app
+   
+- AI agent (vibecoding) often leaves out icons 
+in the buttons, tabs, and segm ctrls.
+- ai agents need design system to work in
+and gui controls provided.
+
+
+3. UI is composed in detail.  Considered
+ Another step to take that makes it less a list of parameter mapped to controls is to do miniature widgets that represent 
+ different properties in the miniature.  Size, Aspect, Padding, Align, On sheet, Corners are all talking
+ about what is on a page, so then a miniature page with controls is presented.
+  
+- The UI is tailored for the purpose of the program such that aspects of the UI
+wouldn't be relevant for another.
+
+- icons are specific to the program, even custom made.
+- the UI is not merely using a stock layout but has
+custom controls required for that app
+
+- deep custom arrangement, weaving, and integration
+of UI elements in a design that won't be produced by an AI just
+given basic instructions to make a thing.  for example, the AI
+when told to provide settings for page setup will often just show
+sliders and text boxes and won't suggest or attempt to 
+make a deeply customized widget that represent different properties in the miniature.
+- The AI will mostly just make flat lists in the GUI, will not
+ask about the locations of controls or where they should go.
+
+
+- more than established design system for the app.
+detailed positioning and integration.
+
+----
+
+PROBLEMS WITH RECENT TRENDS FROM MINIMALIST AND "FLAT" DESIGN
+- Lack of contrast between backgrounds and foreground controls.
+- Lack of graphical outlines means that buttons resemble text labels in the UI
+- lack of graphical differentiation.
+- overuse of button controls for other contexts
+like segmented controls and tabs, making confusing
+UI
+
+
+
+common unrecognized issues in web pages acting as
+application gui:  the layout of the page
+will shift.  let's say a parameter starts at two digits then expands
+to three when the user increases the slider.  in desktop gui of the
+past this was accounted for.  without a gui framework it will push other
+elements in the layout

@@ -1,0 +1,124 @@
+nct-chatbot-volvelle
+
+Volvelle - concentric rings device for calculation
+
+Can form the basis of a software design for chat.
+
+
+Chatbot volvelle - requires running memory table companion possibly
+
+
+The difference from a decoder ring is the difference in job:
+- Decoder ring — cryptographic. One fixed, secret alignment maps cipher → plain. One right answer, hidden.
+- Lullian wheel — combinatorial. Every alignment is legitimate; turning the rings enumerates the space of possible 
+statements and questions so each can be examined. Nothing is hidden, everything is generated.
+
+------
+
+Meta Use of (The Same) Chat Volvelle: 
+- Interpret: read inward, outer ring → centre
+- Generate: read outward, centre → outer ring
+
+Dual-Use Chat Volvelle
+
+
+> would you agree that most things fall into statement/assert or question/query in a chatbot setup?
+yes.
+
+
+Uses set notation.
+
+			Membership: 
+			∈ (is an element of) and 
+			∈
+			/
+			 (is not an element of). 
+			Operations: 
+			∪ (union of all elements), 
+			∩ (intersection of common elements), and 
+			− or 
+			∖ (difference).
+			Subsets: 
+			⊆ (subset) and 
+			⊂ (proper subset). 
+			Special Sets: 
+			∅ or 
+			{} (empty set) and 
+			U or 
+			U (universal set).
+
+
+1. first layer:
+ 
+ Sets up what the sentence will be about.
+
+Statement / Assertion
+  
+	  Affirmation / Confirmation
+	  
+	     -> Ends or does not: Yes, [they did that (made later)]. or Yes. [Ends]
+	  Negation / Denial
+	     -> Ends or does not: No: No, [they didn't do that (made later)]. or No. [Ends]
+	  Statement of Certainty Level. (not sure / certainly, I don't know )
+	     -> Ends or does not.  Certainly, [because they ...].  or Certainly.
+	  
+	  Social Statement
+	     -> Gratitude, Apology
+
+Request / Queries
+   -> Did they do that?
+  
+
+2. second layer
+   graph of items for Who, What, When, Where, How, Why
+
+	Who [set]: 
+	   (person: singular | plural) 
+   	       first, second, third, first plural
+	   subject | object assignment.
+	   
+	  -> You and Sally
+        alternative using set notation: ->You not Sally [who (set)]
+	   
+	What [set] (subject | object) + count + units
+	  ->  5 lbs.of apples 
+	   -> $20
+	   
+	When [set] [past | present | future] [minute | hour | day | week | month | season | year ]  [ ago ]   [ time span/range | point ]
+	  -> Last Saturday
+	
+	Where [set] [geography: (planet, terrain, atmosphere, astronomy) political: (country, province, city), environment: (edifice )]
+	    -> at the Farmers' Market
+	   
+ 	How [set] [manner adverb] [method] [duration]
+	
+	Why [set] [causal factor categories]
+       -> because they needed them for apple pie.
+
+3. Action graph
+   buy 5lbs of apples (object)
+   with $20.
+
+thus
+
+
+
+Request + How = How ... ?
+Statement + Who = He  is . /
+
+
+Request  + How  + singular + present  →  How is … ?
+Request  + Who  + plural   + past     →  Who were … ?
+Statement + Who + singular + present  →  He is …
+Statement + Who + singular + past     →  He was …
+Statement + What + plural  + present  →  They are …   (things, from the table)
+
+
+Centre:  the content to carry  (from / to the graph)
+Ring 1:  Statement | Request
+Ring 2:  Who | What | When | Where | How      ← the focus / slot in play
+Ring 3:  subject / object  ×  singular / plural
+Ring 4:  Time  — past | present | future
+Beside:  the running memory table
+
+

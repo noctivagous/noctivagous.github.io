@@ -47,6 +47,17 @@ q ... query  - conventional ask a question
 
 if 'tr' is followed by prose it is specific.  if 'tr' has commands and flags.
 
+----
+
+Commands for GUI-building opportunities
+
+mk:grid - make grid
+
+It might be easy to confuse at time this with a CLI harness.
+This CLI program is supposed to be different than the CLI code harnesses
+in that it accepts commands, though a CLI harness could be adapted to become this.
+
+
 
 ----
 UNIX-style CLI opportunities

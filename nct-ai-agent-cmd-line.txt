@@ -1,0 +1,55 @@
+Let's start with the major misconceptions in AI software today, 1) having the user articulate 
+everything to the computer is the easiest and most desirable.  In fact, it is a sign that people 
+don't know how to design interactions with AI yet.  It is exhausting to always articulate 
+everything in sentences to the AI agents.  It produces fatigue and is a source of irritation 
+with the AI industry.
+Take air traffic and radio communication.  People use shorthand and codes when they are 
+communicating about processes.  They don't use prose.
+When they are carrying out activities with commands.
+First, don't automatically treat AI interactions in apps as different from traditional software, 
+It is OK, for example, to have a command palette, e.g. a grid of labeled functions, and 
+clicking on a button sends a command to the agent.
+
+We want to start first with a command line interface (CLI) and investigate how we could
+make our own CLI setup that is tailored for an AI or AI agent setup.
+
+----
+
+First proposal:
+
+- agent question line  (text string field, multiline)
+- command / response line (input field)
+----
+
+We want to increase the number of shorthand devices and codes, make a vocabulary
+and a set of conventions that are intuitive to the user.  We want to decrease the number
+of unnecessary places where prose is written.
+
+How is an AI agent different than CLI programs as it would impact an interface
+for an agent CLI?
+  options:  
+     - the AI CLI is within an AI agent system rather than just commands to an agent
+
+What are the differences in the conditions between a regular CLI and what this one would be?
+The CLI typically has only one line, just for input, but we don't have to stay with that.
+
+commands in a CLI are quicker to type out.  When the UNIX CLI was made, each command
+was a program added one at a time but there are other ways to organize a CLI, such as
+starting with category commands that then provide a menu of action commands so that
+the user both has an opportunity to discover commands and also doesn't have to memorize
+everything.  But for our first draft we might just try to see if we can make a UNIX-style CLI
+for agents.
+
+example commands:
+
+tr ...    track a thing (in the background)
+q ... query  - conventional ask a question
+
+if 'tr' is followed by prose it is specific.  if 'tr' has commands and flags.
+
+
+----
+UNIX-style CLI opportunities
+
+q ... | query with pipe lets the output go to a file, for example.
+
